@@ -133,7 +133,7 @@ class Solution {
 }
 
 ---------------------------------pratice daily trust process
-  7 valid sudoku leetcode 36
+  7 valid sudoku leetcode 36 (basic approach)
   class Solution {
     public boolean isValidSudoku(char[][] board) {
         Set<Character>[] rowSet = new HashSet[9];
